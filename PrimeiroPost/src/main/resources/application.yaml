@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: primeiropost
+  jackson:
+    property-naming-strategy: SNAKE_CASE
